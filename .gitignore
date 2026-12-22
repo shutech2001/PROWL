@@ -212,11 +212,15 @@ __marimo__/
 # TeX source files
 *.tex
 
-# outputs
-outputs/
-
 # .mpl-cache
 .mpl-cache/
 
 # real world data
 real_world/
+
+# outputs
+outputs/
+figs/
+
+# .flake8
+.flake8

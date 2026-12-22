@@ -1,5 +1,5 @@
 [project]
-name = "pac-owl"
+name = "prowl"
 version = "0.1.0"
 description = ""
 authors = [
@@ -13,11 +13,23 @@ dependencies = [
     "scipy (>=1.17.1,<2.0.0)",
     "scikit-learn (>=1.8.0,<2.0.0)",
     "pandas (>=3.0.1,<4.0.0)",
-    "pypdf (>=6.8.0,<7.0.0)",
-    "tqdm (>=4.67.3,<5.0.0)"
 ]
 
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.17.8"
+flake8 = "^7.5.0"
+mypy = "^2.5.0"
+pandas-stubs = "^3.1.2.261202"
+scipy-stubs = "^1.18.1.1"
+scikit-learn-stubs = "^0.0.3"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "NPY", "RUF"]
+
+[tool.mypy]
+strict = true
